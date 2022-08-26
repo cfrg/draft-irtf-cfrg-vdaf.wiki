@@ -8,4 +8,4 @@ git checkout draft-irtf-cfrg-vdaf-02
 | Library | Drafts | Implemented VDAFs |
 |-|-|-|
 | [reference](https://github.com/cfrg/draft-irtf-cfrg-vdaf/tree/main/poc) (Sage) | latest | Prio3Aes128Count<br>Prio3Aes128Sum<br>Prio3Aes128Histogram |
-| [libprio-rs](https://github.com/divviup/libprio-rs) (Rust) | 00 (0.7.1)<br>01 (0.8.2) | Prio3Aes128Count<br>Prio3Aes128Sum<br>Prio3Aes128Histogram |
+| [libprio-rs](https://github.com/divviup/libprio-rs) (Rust) | 00 (0.7.1)<br>01 (0.8.3) | Prio3Aes128Count<br>Prio3Aes128Sum<br>Prio3Aes128Histogram |
